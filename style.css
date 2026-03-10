@@ -1,0 +1,299 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right,#ffe6f0,#fff0f5);
+    text-align:center;
+}
+
+/* HEADER */
+
+header{
+    background:#ff4d6d;
+    color:white;
+    padding:40px;
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+    font-size:40px;
+    color:white;
+    text-shadow:0 0 10px #fff,
+                 0 0 20px #ff4d6d,
+                 0 0 30px #ff4d6d;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* HERO IMAGE */
+
+.hero img{
+    width:300px;
+    border-radius:20px;
+    margin:30px 0;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.hero img:hover{
+    transform:scale(1.05);
+}
+
+/* SECTIONS */
+
+section{
+    padding:40px 20px;
+}
+
+h2{
+    margin-bottom:20px;
+    font-size:30px;
+    color:#ff4d6d;
+}
+
+/* ABOUT */
+
+.about p{
+    max-width:600px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* GALLERY */
+
+.gallery .images{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:200px;
+    border-radius:15px;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+/* MESSAGE */
+
+.message p{
+    font-size:20px;
+    color:#444;
+}
+
+/* BUTTON */
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#e63956;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    background:#ff4d6d;
+    color:white;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    .hero img{
+        width:90%;
+    }
+
+    .gallery img{
+        width:90%;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+}
+.hearts{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    pointer-events:none;
+}
+
+.hearts span{
+    font-size:30px;
+    animation:float 6s linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-800px);
+        opacity:0;
+    }
+}
+.love-box{
+    margin:30px auto;
+    padding:20px;
+    width:60%;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    font-size:20px;
+    animation:fade 3s infinite alternate;
+}
+
+@keyframes fade{
+    from{
+        transform:scale(1);
+    }
+    to{
+        transform:scale(1.05);
+    }
+}
+.heart-container{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    pointer-events:none;
+}
+
+.heart{
+    width:20px;
+    height:20px;
+    background:red;
+    transform:rotate(45deg);
+    animation:floatHeart 6s linear infinite;
+}
+
+.heart::before,
+.heart::after{
+    content:"";
+    width:20px;
+    height:20px;
+    background:red;
+    border-radius:50%;
+    position:absolute;
+}
+
+.heart::before{
+    top:-10px;
+}
+
+.heart::after{
+    left:-10px;
+}
+
+@keyframes floatHeart{
+    0%{
+        transform:translateY(0) rotate(45deg);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-800px) rotate(45deg);
+        opacity:0;
+    }
+}
+/* PROPOSAL SECTION */
+
+.proposal{
+    padding:60px 20px;
+    background:#fff;
+}
+
+.proposal-text{
+    font-size:35px;
+    color:#ff4d6d;
+    animation:pulse 2s infinite;
+}
+
+/* TEXT PULSE ANIMATION */
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.1);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* BUTTONS */
+
+.proposal-buttons{
+    margin-top:30px;
+}
+
+.proposal-buttons button{
+    padding:15px 30px;
+    margin:10px;
+    border:none;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+/* YES BUTTON */
+
+.yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+.yes:hover{
+    transform:scale(1.2);
+    background:#e63956;
+}
+
+/* NO BUTTON */
+
+.no{
+    background:#444;
+    color:white;
+}
+
+.no:hover{
+    transform:translateX(20px);
+}
